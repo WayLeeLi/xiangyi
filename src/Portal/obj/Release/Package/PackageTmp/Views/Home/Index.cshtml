@@ -1,0 +1,568 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<script src="~/js/index.js"></script>
+@section scripts {
+
+}
+<!-- HERO 区块 -->
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-worldmap" id="heroWorldmap">
+        <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" fill="white">
+            <path d="M95,70 L130,65 L155,75 L165,90 L160,110 L145,125 L140,145 L125,160 L110,170 L95,175 L80,165 L70,150 L65,130 L70,110 L80,90 Z" />
+            <path d="M155,75 L185,70 L200,80 L205,100 L195,115 L180,120 L165,115 L160,100 Z" />
+            <path d="M125,175 L140,180 L145,195 L135,205 L120,200 L115,185 Z" />
+            <path d="M145,215 L175,210 L200,220 L215,245 L220,275 L215,305 L205,330 L190,345 L170,350 L155,340 L145,320 L140,295 L140,265 L145,240 Z" />
+            <path d="M440,55 L470,50 L495,58 L500,75 L490,88 L475,92 L460,88 L448,78 Z" />
+            <path d="M460,88 L490,88 L510,100 L515,118 L505,130 L490,135 L475,128 L465,115 L460,100 Z" />
+            <path d="M468,30 L480,22 L490,28 L492,42 L482,50 L470,48 Z" />
+            <path d="M490,25 L505,18 L512,30 L508,45 L496,48 L488,40 Z" />
+            <path d="M432,60 L442,55 L448,65 L442,75 L432,72 Z" />
+            <path d="M455,155 L490,148 L520,158 L540,180 L550,210 L548,245 L540,275 L525,300 L505,315 L485,318 L465,308 L450,285 L442,255 L442,220 L448,190 L455,170 Z" />
+            <path d="M525,130 L555,125 L570,135 L575,155 L565,168 L545,172 L528,162 L522,145 Z" />
+            <path d="M530,55 L580,45 L630,40 L680,45 L720,55 L750,70 L760,90 L755,110 L735,125 L710,130 L680,128 L650,122 L620,118 L595,112 L570,105 L548,95 L535,82 Z" />
+            <path d="M595,130 L620,125 L638,135 L642,155 L635,175 L618,185 L600,182 L588,168 L585,150 Z" />
+            <path d="M660,140 L685,135 L705,145 L710,162 L698,175 L678,178 L662,168 L657,153 Z" />
+            <path d="M705,160 L725,155 L738,165 L740,180 L728,190 L712,188 L703,177 Z" />
+            <path d="M660,80 L700,72 L735,78 L748,95 L742,115 L720,125 L695,125 L672,118 L658,103 Z" />
+            <path d="M758,75 L768,70 L775,78 L772,90 L762,93 L755,85 Z" />
+            <path d="M768,90 L778,85 L785,93 L782,105 L772,108 L765,100 Z" />
+            <path d="M700,280 L740,272 L775,278 L798,295 L805,318 L800,342 L782,358 L758,362 L732,355 L712,338 L702,315 L698,295 Z" />
+            <path d="M818,318 L826,312 L832,322 L828,335 L820,338 L815,328 Z" />
+            <path d="M202,18 L230,12 L252,20 L258,38 L245,50 L222,52 L205,42 Z" />
+            <path d="M695,195 L712,192 L718,200 L712,208 L698,206 Z" />
+            <path d="M718,200 L735,196 L742,205 L736,213 L722,210 Z" />
+            <path d="M728,128 L733,124 L737,130 L734,137 L729,135 Z" />
+            <path d="M538,258 L546,252 L552,262 L550,278 L543,282 L536,275 L534,263 Z" />
+        </svg>
+    </div>
+
+    <svg class="hero-circuit" id="heroCircuit" viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="white" stroke-width="1">
+        <line x1="0" y1="150" x2="200" y2="150" />
+        <circle cx="200" cy="150" r="4" fill="white" />
+        <line x1="200" y1="150" x2="200" y2="80" />
+        <line x1="200" y1="80" x2="350" y2="80" />
+        <circle cx="350" cy="80" r="4" fill="white" />
+        <line x1="350" y1="80" x2="350" y2="250" />
+        <line x1="350" y1="250" x2="550" y2="250" />
+        <circle cx="550" cy="250" r="4" fill="white" />
+        <line x1="550" y1="250" x2="550" y2="120" />
+        <line x1="550" y1="120" x2="800" y2="120" />
+        <circle cx="800" cy="120" r="4" fill="white" />
+        <line x1="800" y1="120" x2="800" y2="380" />
+        <line x1="800" y1="380" x2="1000" y2="380" />
+        <line x1="100" y1="400" x2="100" y2="300" />
+        <circle cx="100" cy="300" r="4" fill="white" />
+        <line x1="100" y1="300" x2="450" y2="300" />
+        <circle cx="450" cy="300" r="4" fill="white" />
+        <line x1="450" y1="300" x2="450" y2="450" />
+        <line x1="450" y1="450" x2="700" y2="450" />
+        <circle cx="700" cy="450" r="4" fill="white" />
+        <line x1="700" y1="450" x2="700" y2="550" />
+        <line x1="0" y1="500" x2="250" y2="500" />
+        <circle cx="250" cy="500" r="4" fill="white" />
+        <line x1="250" y1="500" x2="250" y2="350" />
+        <line x1="250" y1="350" x2="620" y2="350" />
+        <circle cx="620" cy="350" r="4" fill="white" />
+        <line x1="620" y1="350" x2="620" y2="480" />
+        <line x1="620" y1="480" x2="900" y2="480" />
+    </svg>
+
+    <div class="hero-inner">
+        <div class="hero-content">
+            <div class="hero-badge" data-zh="💻 20+ 客製軟體開發商" data-en="💻 20+ Custom Software Developer">💻 20+ 客製軟體開發商</div>
+            <h1 data-zh="打造<em>高效率</em><br>企業數位轉型" data-en="Build <em>High-Efficiency</em><br>Digital Transformation">打造<em>高效率</em><br>企業數位轉型</h1>
+            <p class="hero-sub" data-zh="翔逸資訊提供 ERP、CRM、IOT、電商與客製化資訊系統，深耕台灣市場 20 年以上，協助各行各業提升營運效能。" data-en="MyFlySoft provides ERP, CRM, IoT, E-commerce and custom IT systems. With 20+ years in Taiwan, we help enterprises boost operational efficiency.">翔逸資訊提供 ERP、CRM、IOT、電商與客製化資訊系統，深耕台灣市場 20 年以上，協助各行各業提升營運效能。</p>
+            <div class="hero-cta">
+                <a href="#inquiry" class="btn-primary" data-zh="📩 免費諮詢方案" data-en="📩 Free Consultation">📩 免費諮詢方案</a>
+                <a href="#solutions" class="btn-outline" data-zh="查看解決方案" data-en="View Solutions">查看解決方案</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item"><div class="stat-num"><span class="count-up" data-target="500">0</span><span>+</span></div><div class="stat-label" data-zh="服務客戶數" data-en="Clients Served">服務客戶數</div></div>
+                <div class="stat-item"><div class="stat-num"><span class="count-up" data-target="20">0</span><span>+</span></div><div class="stat-label" data-zh="深耕產業年數" data-en="Years Experience">深耕產業年數</div></div>
+                <div class="stat-item"><div class="stat-num"><span class="count-up" data-target="30">0</span><span>+</span></div><div class="stat-label" data-zh="軟體產品模組" data-en="Software Modules">軟體產品模組</div></div>
+            </div>
+        </div>
+
+        <div class="hero-visual-wrap">
+            <div class="hero-right-tabs">
+                <button class="hero-tab-btn active" id="tabPortfolio" onclick="switchHeroTab('portfolio')">🖥 作品案例</button>
+                <button class="hero-tab-btn" id="tabFeatures" onclick="switchHeroTab('features')">⚡ 產品特色</button>
+            </div>
+            <div class="hero-tab-panels">
+                <div id="panelFeatures">
+                    <div class="hero-visual-frame">
+                        <div class="hero-feature-cards">
+                            <div class="hero-feat-card"><div class="hero-feat-icon">🏢</div><div class="hero-feat-title" data-zh="ERP 企業資源規劃" data-en="ERP Planning">ERP 企業資源規劃</div><div class="hero-feat-desc" data-zh="整合採購、財務、生產、銷售全流程" data-en="Integrate procurement, finance, production & sales">整合採購、財務、生產、銷售全流程</div></div>
+                            <div class="hero-feat-card"><div class="hero-feat-icon">🤝</div><div class="hero-feat-title" data-zh="CRM 客戶關係管理" data-en="CRM System">CRM 客戶關係管理</div><div class="hero-feat-desc" data-zh="客戶追蹤、業務管道、售後服務一體化" data-en="Customer tracking, sales pipeline, after-service">客戶追蹤、業務管道、售後服務一體化</div></div>
+                            <div class="hero-feat-card"><div class="hero-feat-icon">🌐</div><div class="hero-feat-title" data-zh="IOT 智慧設備整合" data-en="IoT Integration">IOT 智慧設備整合</div><div class="hero-feat-desc" data-zh="感測器、設備監控、數據即時回傳分析" data-en="Sensors, device monitoring, real-time data analytics">感測器、設備監控、數據即時回傳分析</div></div>
+                            <div class="hero-feat-card"><div class="hero-feat-icon">🛍️</div><div class="hero-feat-title" data-zh="電商平台整合" data-en="E-commerce">電商平台整合</div><div class="hero-feat-desc" data-zh="官網購物車、多平台訂單同步、金流串接" data-en="Shopping cart, multi-platform order sync, payment">官網購物車、多平台訂單同步、金流串接</div></div>
+                        </div>
+                    </div>
+                </div>
+                <div id="panelPortfolio">
+                    <div class="portfolio-carousel">
+                        <div class="port-slides" id="portSlides">
+                            <div class="port-slide active">
+                                <img src="~/images/web/1.jpg" alt="Alternate Text" />
+                                <div class="port-slide-overlay"><div class="port-slide-tag">IoT · 即時管理</div><div class="port-slide-title">智慧能源 IOT 即時監控儀表板</div></div>
+                            </div>
+                            <div class="port-slide active">
+                                <img src="~/images/web/2.jpg" alt="Alternate Text" />
+                                <div class="port-slide-overlay"><div class="port-slide-tag">ERP · 企業管理</div><div class="port-slide-title">製造業 ERP 品目資料管理系統</div></div>
+                            </div>
+                            <div class="port-slide active">
+                                <img src="~/images/web/3.jpg" alt="Alternate Text" />
+                                <div class="port-slide-overlay"><div class="port-slide-tag">電商 · 官網</div><div class="port-slide-title">品牌電商購物網站暨官網</div></div>
+                            </div>
+                            <div class="port-slide active">
+                                <img src="~/images/web/4.jpg" alt="Alternate Text" />
+                                <div class="port-slide-overlay"><div class="port-slide-tag">教育 · 課程管理</div><div class="port-slide-title">藝術資源推廣教育中心入口網站</div></div>
+                            </div>
+                            <div class="port-slide active">
+                                <img src="~/images/web/5.jpg" alt="Alternate Text" />
+                                <div class="port-slide-overlay"><div class="port-slide-tag">觀光 · 網站</div><div class="port-slide-title">動物園官方網站暨館區導覽系統</div></div>
+                            </div>
+                            <div class="port-slide active">
+                                <img src="~/images/web/6.jpg" alt="Alternate Text" />
+                                <div class="port-slide-overlay"><div class="port-slide-tag">IOT · 環境監測</div><div class="port-slide-title">氣象環境即時監控管理系統</div></div>
+                            </div>
+                            <div class="port-slide active">
+                                <img src="~/images/web/7.jpg" alt="Alternate Text" />
+                                <div class="port-slide-overlay"><div class="port-slide-tag">電商 · 精品</div><div class="port-slide-title">精品珠寶電商購物平台</div></div>
+                            </div>
+                            <div class="port-slide active">
+                                <img src="~/images/web/8.jpg" alt="Alternate Text" />
+                                <div class="port-slide-overlay"><div class="port-slide-tag">餐飲 · 品牌官網</div><div class="port-slide-title">餐飲品牌多語言形象官網</div></div>
+                            </div>
+                        </div>
+                        <button class="port-prev" aria-label="Previous">‹</button>
+                        <button class="port-next" aria-label="Next">›</button>
+                        <div class="port-dots" id="portDots">
+                            <button class="port-dot active" onclick="portGo(0)"></button>
+                            <button class="port-dot" onclick="portGo(1)"></button>
+                            <button class="port-dot" onclick="portGo(2)"></button>
+                            <button class="port-dot" onclick="portGo(3)"></button>
+                            <button class="port-dot" onclick="portGo(4)"></button>
+                            <button class="port-dot" onclick="portGo(5)"></button>
+                            <button class="port-dot" onclick="portGo(6)"></button>
+                            <button class="port-dot" onclick="portGo(7)"></button>
+                        </div>
+
+                        <!-- Thumbnail strip -->
+                        <div class="port-thumbs" id="portThumbs">
+                            <div class="port-thumb active" onclick="portGo(0)">
+                                <img src="~/images/web/1.jpg" />
+                            </div>
+                            <div class="port-thumb active" onclick="portGo(1)">
+                                <img src="~/images/web/2.jpg" />
+                            </div>
+                            <div class="port-thumb active" onclick="portGo(2)">
+                                <img src="~/images/web/3.jpg" />
+                            </div>
+                            <div class="port-thumb active" onclick="portGo(3)">
+                                <img src="~/images/web/4.jpg" />
+                            </div>
+                            <div class="port-thumb active" onclick="portGo(4)">
+                                <img src="~/images/web/5.jpg" />
+                            </div>
+                            <div class="port-thumb active" onclick="portGo(5)">
+                                <img src="~/images/web/6.jpg" />
+                            </div>
+                            <div class="port-thumb active" onclick="portGo(6)">
+                                <img src="~/images/web/7.jpg" />
+                            </div>
+                            <div class="port-thumb active" onclick="portGo(7)">
+                                <img src="~/images/web/8.jpg" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+<!-- PRODUCT CATEGORIES -->
+<section class="categories-section" id="products">
+    <div class="categories-inner">
+        <div class="fade-up">
+            <div class="section-label">產品目錄</div>
+            <h2 class="section-title">全方位軟體產品<br>滿足各行各業需求</h2>
+            <p class="section-sub">從零售連鎖到製造業，從服務業到電商，翔逸資訊提供垂直整合的資訊系統解決方案。</p>
+        </div>
+        <div class="cat-grid">
+            <a href="#" class="cat-card fade-up">
+                <div class="cat-card-icon">🏢</div>
+                <h4>ERP 企業資源規劃</h4>
+                <p>財務、採購、生產、銷售、庫存一體化管理</p>
+                <div class="cat-count">→ 了解更多</div>
+            </a>
+            <a href="#" class="cat-card fade-up">
+                <div class="cat-card-icon">🌐</div>
+                <h4>IOT 智慧物聯網開發</h4>
+                <p>感測器整合、設備連網、即時數據收集與遠端監控</p>
+                <div class="cat-count">→ 了解更多</div>
+            </a>
+            <a href="#" class="cat-card fade-up">
+                <div class="cat-card-icon">📦</div>
+                <h4>WMS 倉儲管理系統</h4>
+                <p>條碼掃描、揀貨路徑最佳化、即時庫存追蹤</p>
+                <div class="cat-count">→ 了解更多</div>
+            </a>
+            <a href="#" class="cat-card fade-up">
+                <div class="cat-card-icon">🤝</div>
+                <h4>CRM 客戶關係管理</h4>
+                <p>客戶追蹤、業務管道、銷售自動化與售後服務整合</p>
+                <div class="cat-count">→ 了解更多</div>
+            </a>
+            <a href="#" class="cat-card fade-up">
+                <div class="cat-card-icon">🛍️</div>
+                <h4>電商平台整合</h4>
+                <p>串接蝦皮、Momo、Line購物、自有購物車</p>
+                <div class="cat-count">→ 了解更多</div>
+            </a>
+            <a href="#" class="cat-card fade-up">
+                <div class="cat-card-icon">🤖</div>
+                <h4>AI 整合應用開發</h4>
+                <p>大語言模型串接、智慧客服、自動化流程與預測分析</p>
+                <div class="cat-count">→ 了解更多</div>
+            </a>
+            <a href="#" class="cat-card fade-up">
+                <div class="cat-card-icon">📱</div>
+                <h4>行動 App 開發</h4>
+                <p>iOS / Android 客製 App，串接後端 API</p>
+                <div class="cat-count">→ 了解更多</div>
+            </a>
+            <a href="#" class="cat-card fade-up" style="background: var(--navy); border-color: transparent;">
+                <div class="cat-card-icon" style="background: rgba(255,255,255,0.1);">⚙️</div>
+                <h4 style="color:var(--white);">客製化開發</h4>
+                <p style="color:var(--gray-500);">依您的業務流程量身打造，無縫接軌現有系統</p>
+                <div class="cat-count" data-zh="→ 洽詢專案" data-en="→ Contact Us">→ 洽詢專案</div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- SOLUTIONS - DARK SECTION -->
+<section class="solutions-section" id="solutions">
+    <div class="solutions-inner">
+        <div class="fade-up">
+            <div class="section-label" style="color:var(--teal);">產業解決方案</div>
+            <h2 class="section-title">深耕各產業的<br>垂直整合方案</h2>
+            <p class="section-sub">超過 20 年產業積累，翔逸資訊了解每個行業的獨特挑戰，提供量身訂製的數位轉型路徑。</p>
+        </div>
+        <div class="sol-grid" style="margin-top: 56px;">
+
+            <div class="sol-card fade-up">
+                <div class="sol-visual">🌐</div>
+                <div class="sol-body">
+                    <div class="sol-tag">IOT · 物聯網</div>
+                    <div class="sol-name">IOT 智慧物聯網整合開發</div>
+                    <div class="sol-desc">感測器串接、設備遠端監控、即時數據儀表板、異常告警與自動化控制。</div>
+                    <a href="#inquiry" class="sol-link">了解詳情 →</a>
+                </div>
+            </div>
+
+            <div class="sol-card fade-up">
+                <div class="sol-visual">🏭</div>
+                <div class="sol-body">
+                    <div class="sol-tag">製造 · 生產</div>
+                    <div class="sol-name">製造業 ERP 生產排程系統</div>
+                    <div class="sol-desc">BOM 物料清單、製程管理、品管追蹤、成本核算，打通前後端供應鏈。</div>
+                    <a href="#inquiry" class="sol-link">了解詳情 →</a>
+                </div>
+            </div>
+
+            <div class="sol-card fade-up">
+                <div class="sol-visual">🍽️</div>
+                <div class="sol-body">
+                    <div class="sol-tag">餐飲 · F&B</div>
+                    <div class="sol-name">餐飲業智慧點餐管理系統</div>
+                    <div class="sol-desc">桌邊點餐、廚房顯示、外送整合、食材耗用分析、多品牌總控台。</div>
+                    <a href="#inquiry" class="sol-link">了解詳情 →</a>
+                </div>
+            </div>
+
+            <div class="sol-card fade-up">
+                <div class="sol-visual">🎓</div>
+                <div class="sol-body">
+                    <div class="sol-tag">教育 · 考試</div>
+                    <div class="sol-name">教育機構考試系統及行政管理</div>
+                    <div class="sol-desc">線上出題、自動閱卷、成績分析、學員管理、課程排班與行政作業整合。</div>
+                    <a href="#inquiry" class="sol-link">了解詳情 →</a>
+                </div>
+            </div>
+
+            <div class="sol-card fade-up">
+                <div class="sol-visual">🛍️</div>
+                <div class="sol-body">
+                    <div class="sol-tag">電商 · OMO</div>
+                    <div class="sol-name">線上線下融合電商解決方案</div>
+                    <div class="sol-desc">官網購物車、多平台訂單同步、自動開立電子發票、客服工單整合。</div>
+                    <a href="#inquiry" class="sol-link">了解詳情 →</a>
+                </div>
+            </div>
+
+            <div class="sol-card fade-up">
+                <div class="sol-visual">🏥</div>
+                <div class="sol-body">
+                    <div class="sol-tag">醫療 · 診所</div>
+                    <div class="sol-name">診所醫療管理資訊系統</div>
+                    <div class="sol-desc">門診掛號、病歷管理、醫療申報、藥品庫存、健保卡讀取整合。</div>
+                    <a href="#inquiry" class="sol-link">了解詳情 →</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="#inquiry" data-zh="查看全部產業方案 →" data-en="View All Industry Solutions →" style="display:inline-flex;align-items:center;gap:8px;padding:14px 36px;border:2px solid rgba(0,200,160,0.4);color:var(--teal);background:transparent;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;transition:all .25s;" onmouseover="this.style.background='rgba(0,200,160,0.1)'" onmouseout="this.style.background='transparent'">
+                查看全部產業方案 →
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CLIENTS / PARTNERS -->
+<section class="clients-section" id="clients">
+    <div class="clients-inner">
+        <div class="fade-up">
+            <div class="section-label">合作夥伴</div>
+            <h2 class="section-title">500+ 企業的信賴選擇</h2>
+            <p class="section-sub">橫跨零售、製造、餐飲、物流等多元產業，翔逸資訊長期守護企業數位化轉型的每一步。</p>
+        </div>
+        <div class="client-grid" style="margin-top: 56px;">
+            <a href="#" class="client-card fade-up">
+                <div class="client-logo">🏦</div>
+                <h5>銀行金融業</h5>
+                <p>金融後台系統、客戶管理、合規報表</p>
+            </a>
+            <a href="#" class="client-card fade-up">
+                <div class="client-logo">🏗️</div>
+                <h5>製造業</h5>
+                <p>ERP 生產管理、報廢追蹤</p>
+            </a>
+            <a href="#" class="client-card fade-up">
+                <div class="client-logo">🍜</div>
+                <h5>餐飲連鎖</h5>
+                <p>點餐系統結合外送平台整合</p>
+            </a>
+            <a href="#" class="client-card fade-up">
+                <div class="client-logo">📦</div>
+                <h5>物流電商</h5>
+                <p>WMS 倉儲 + 多平台訂單同步</p>
+            </a>
+            <a href="#" class="client-card fade-up">
+                <div class="client-logo">🏥</div>
+                <h5>醫療診所</h5>
+                <p>門診掛號、健保申報一體化</p>
+            </a>
+            <a href="#" class="client-card fade-up">
+                <div class="client-logo">🏫</div>
+                <h5>教育機構</h5>
+                <p>學員管理、課程排班、收費系統</p>
+            </a>
+            <a href="#" class="client-card fade-up">
+                <div class="client-logo">🏛️</div>
+                <h5>政府、法人機構</h5>
+                <p>行政管理、公文系統、資訊安全合規</p>
+            </a>
+            <a href="#" class="client-card fade-up" style="background: var(--navy); border-color: transparent;">
+                <div class="client-logo" style="background: rgba(255,255,255,0.07); font-size: 32px;">🌐</div>
+                <h5 style="color: var(--white);">更多產業</h5>
+                <p style="color: var(--gray-500);">歡迎詢問您所在的產業</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- HOT SEARCH -->
+<section class="hot-search-section" id="search">
+    <div class="hot-search-inner">
+        <div class="fade-up" style="text-align: center; margin-bottom: 48px;">
+            <div class="section-label" style="justify-content: center;">熱門搜尋</div>
+            <h2 class="section-title">找到您需要的<br>軟體解決方案</h2>
+            <p class="section-sub" style="margin: 0 auto;">輸入您的業務需求，讓我們為您推薦最適合的系統模組。</p>
+        </div>
+        <div class="hot-search-bar-wrap">
+            <div class="hot-search-bar">
+                <div class="hot-search-icon">🔍</div>
+                <input type="text" placeholder="輸入系統名稱、功能需求或產業類別…" id="hotSearch" data-zh-placeholder="輸入系統名稱、功能需求或產業類別…" data-en-placeholder="Enter system name, feature needs or industry…">
+                <button onclick="doHotSearch()" data-zh="立即搜尋" data-en="Search">立即搜尋</button>
+            </div>
+        </div>
+        <div class="hot-tags-section">
+            <div class="hot-tags-label">🔥 熱門搜尋關鍵字</div>
+            <div class="hot-tags-cloud">
+                <a href="#" class="hot-tag hot-tag-xl">ERP 系統</a>
+                <a href="#" class="hot-tag hot-tag-lg">連鎖 POS</a>
+                <a href="#" class="hot-tag hot-tag-lg">進銷存管理</a>
+                <a href="#" class="hot-tag hot-tag-xl">倉儲管理</a>
+                <a href="#" class="hot-tag hot-tag-md">電子發票</a>
+                <a href="#" class="hot-tag hot-tag-lg">人事薪資</a>
+                <a href="#" class="hot-tag hot-tag-md">電商整合</a>
+                <a href="#" class="hot-tag hot-tag-xl">客製開發</a>
+                <a href="#" class="hot-tag hot-tag-sm">雲端部署</a>
+                <a href="#" class="hot-tag hot-tag-md">行動 App</a>
+                <a href="#" class="hot-tag hot-tag-lg">BI 報表</a>
+                <a href="#" class="hot-tag hot-tag-sm">API 串接</a>
+                <a href="#" class="hot-tag hot-tag-md">餐飲系統</a>
+                <a href="#" class="hot-tag hot-tag-sm">健保申報</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- INQUIRY FORM -->
+<section class="inquiry-section" id="inquiry">
+    <div class="inquiry-inner">
+        <div class="inquiry-left fade-up">
+            <div class="section-label" style="color:var(--teal);">聯絡我們</div>
+            <h2 class="section-title">告訴我們您的需求</h2>
+            <p class="section-sub">無論是系統評估、功能諮詢或客製開發，我們的顧問團隊將在一個工作天內回覆您。</p>
+            <ul class="trust-list">
+                <li class="trust-item">
+                    <div class="trust-icon">⚡</div>
+                    <span class="trust-text" data-zh="一個工作天內專人回覆" data-en="Expert reply within one business day">一個工作天內專人回覆</span>
+                </li>
+                <li class="trust-item">
+                    <div class="trust-icon">🇹🇼</div>
+                    <span class="trust-text" data-zh="台灣在地開發與維護團隊" data-en="Taiwan-based development & support team">台灣在地開發與維護團隊</span>
+                </li>
+                <li class="trust-item">
+                    <div class="trust-icon">🛠️</div>
+                    <span class="trust-text" data-zh="免費系統功能演示 Demo" data-en="Free system demo available">免費系統功能演示 Demo</span>
+                </li>
+                <li class="trust-item">
+                    <div class="trust-icon">📋</div>
+                    <span class="trust-text" data-zh="提供客製化需求評估報告" data-en="Customized requirements assessment report">提供客製化需求評估報告</span>
+                </li>
+                <li class="trust-item">
+                    <div class="trust-icon">🔒</div>
+                    <span class="trust-text" data-zh="您的資料絕對保密不外流" data-en="Your data is strictly confidential">您的資料絕對保密不外流</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="inquiry-form-card fade-up" id="inquiryFormCard">
+            <div id="formContent">
+                <div class="form-header">
+                    <h3 data-zh="發送詢問" data-en="Send Inquiry">發送詢問</h3>
+                    <p data-zh="填寫以下資料，我們將為您安排專屬顧問進行系統說明。" data-en="Fill in the details below and our consultant will reach out to you.">填寫以下資料，我們將為您安排專屬顧問進行系統說明。</p>
+                </div>
+                <div class="form-urgency">
+                    <div class="form-urgency-dot"></div>
+                    <span data-zh="💬 今日已有 8 筆詢問，立即填寫獲得優先服務！" data-en="💬 8 inquiries today — submit now for priority service!">💬 今日已有 8 筆詢問，立即填寫獲得優先服務！</span>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label><span data-zh="姓名" data-en="Name">姓名</span> <span class="required">*</span></label>
+                        <input type="text" placeholder="王小明" id="fname" data-zh-placeholder="王小明" data-en-placeholder="John Smith">
+                    </div>
+                    <div class="form-group">
+                        <label><span data-zh="公司職稱" data-en="Title">公司職稱</span></label>
+                        <input type="text" placeholder="資訊部主任" id="title" data-zh-placeholder="資訊部主任" data-en-placeholder="IT Manager">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label><span data-zh="公司 Email" data-en="Company Email">公司 Email</span> <span class="required">*</span></label>
+                    <input type="email" placeholder="yourname@company.com.tw" id="email">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label><span data-zh="公司名稱" data-en="Company">公司名稱</span> <span class="required">*</span></label>
+                        <input type="text" placeholder="XX 股份有限公司" id="company" data-zh-placeholder="XX 股份有限公司" data-en-placeholder="Your Company Ltd.">
+                    </div>
+                    <div class="form-group">
+                        <label><span data-zh="聯絡電話" data-en="Phone">聯絡電話</span></label>
+                        <input type="tel" placeholder="02-1234-5678" id="phone">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label><span data-zh="諮詢項目" data-en="Inquiry Topic">諮詢項目</span> <span class="required">*</span></label>
+                    <select id="inquiryType">
+                        <option value="" data-zh="請選擇您的需求類型…" data-en="Please select your inquiry type…">請選擇您的需求類型…</option>
+                        <option data-zh="ERP 企業資源規劃系統" data-en="ERP System">ERP 企業資源規劃系統</option>
+                        <option data-zh="POS 銷售管理系統" data-en="POS System">POS 銷售管理系統</option>
+                        <option data-zh="WMS 倉儲管理系統" data-en="WMS Warehouse System">WMS 倉儲管理系統</option>
+                        <option data-zh="人事薪資管理系統" data-en="HR & Payroll System">人事薪資管理系統</option>
+                        <option data-zh="電商平台整合" data-en="E-commerce Integration">電商平台整合</option>
+                        <option data-zh="行動 App 開發" data-en="Mobile App Development">行動 App 開發</option>
+                        <option data-zh="客製化軟體開發" data-en="Custom Software Development">客製化軟體開發</option>
+                        <option data-zh="系統維護升級" data-en="System Maintenance & Upgrade">系統維護升級</option>
+                        <option data-zh="其他諮詢" data-en="Other Inquiry">其他諮詢</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label><span data-zh="需求說明" data-en="Details">需求說明</span> <span class="required">*</span></label>
+                    <textarea placeholder="請簡述您的業務需求、現有系統問題、或希望改善的流程…" id="message" data-zh-placeholder="請簡述您的業務需求、現有系統問題、或希望改善的流程…" data-en-placeholder="Briefly describe your business needs, current system issues, or processes you'd like to improve…"></textarea>
+                </div>
+                <button class="form-submit" onclick="submitForm()">
+                    <span data-zh="📩 送出諮詢申請 — 免費服務" data-en="📩 Submit Inquiry — Free Service">📩 送出諮詢申請 — 免費服務</span>
+                    <svg width="16" height="16" fill="none" viewBox="0 0 20 20"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </button>
+                <p class="form-privacy" data-zh="🔒 翔逸資訊尊重您的隱私。您的資料僅供服務聯繫，絕不對外提供。<a href='#'>隱私政策</a>" data-en="🔒 MyFlySoft respects your privacy. Your data is for service contact only. <a href='#'>Privacy Policy</a>">🔒 翔逸資訊尊重您的隱私。您的資料僅供服務聯繫，絕不對外提供。<a href="#">隱私政策</a></p>
+            </div>
+            <div class="form-success" id="formSuccess">
+                <div class="success-icon">✅</div>
+                <div class="success-title">諮詢已送出！</div>
+                <p class="success-msg">感謝您的詢問！我們的顧問將在一個工作天內與您聯絡，為您安排系統說明與 Demo 展示。</p>
+                <div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                    <a href="#products" class="btn-teal" style="text-decoration:none; padding: 12px 24px; font-size:14px;">瀏覽產品</a>
+                    <a href="#solutions" class="btn-ghost" style="text-decoration:none; padding: 12px 24px; font-size:14px; color: var(--navy); border-color: var(--gray-300);">查看解決方案</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NEWS -->
+<section class="news-section" id="news">
+    <div class="news-inner">
+        <div class="fade-up" style="display:flex; justify-content:space-between; align-items:flex-end;">
+            <div>
+                <div class="section-label">最新消息</div>
+                <h2 class="section-title">Myflysoft News</h2>
+            </div>
+            <a href="#" style="font-size:14px;font-weight:600;color:var(--teal);text-decoration:none;" id="newsViewAll" data-zh="查看全部 →" data-en="View All →">查看全部 →</a>
+        </div>
+        <div class="news-grid">
+            <a href="#" class="news-card featured fade-up">
+                <div class="news-card-img" style="background: linear-gradient(135deg, #0d2236 0%, #1a3a5c 50%, #0f2d4a 100%); font-size:72px; position:relative; overflow:hidden;">
+                    🌐
+                    <div style="position:absolute;bottom:16px;left:20px;right:20px;display:flex;gap:8px;flex-wrap:wrap;">
+                        <span style="background:rgba(0,200,160,0.2);border:1px solid rgba(0,200,160,0.4);color:#00e8b8;font-size:10px;font-weight:700;padding:3px 10px;border-radius:100px;letter-spacing:1px;">IOT</span>
+                        <span style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.7);font-size:10px;font-weight:700;padding:3px 10px;border-radius:100px;letter-spacing:1px;">AI 整合</span>
+                    </div>
+                </div>
+                <div class="news-card-body">
+                    <div class="news-tag">技術動態</div>
+                    <h4>翔逸資訊完成首個 IOT × AI 雙核心整合專案，正式上線運行</h4>
+                    <p>本案結合感測器即時數據擷取與 AI 異常預測模型，成功協助製造業客戶將設備故障預警率提升逾 40%，為翔逸 IOT 與 AI 業務的重要里程碑。</p>
+                    <div class="news-date">2026 — 04 — 18</div>
+                </div>
+            </a>
+            <a href="#" class="news-card fade-up">
+                <div class="news-card-img" style="background: linear-gradient(135deg, #1a2840, #243a5a);">🏫</div>
+                <div class="news-card-body">
+                    <div class="news-tag">客戶導入</div>
+                    <h4>某縣市教育局導入線上考試暨行政管理系統，覆蓋 12 所學校</h4>
+                    <p>系統支援線上出題、自動閱卷與成績分析，顯著降低人工作業時數。</p>
+                    <div class="news-date">2026 — 03 — 12</div>
+                </div>
+            </a>
+            <a href="#" class="news-card fade-up">
+                <div class="news-card-img" style="background: linear-gradient(135deg, #1a2f38, #0e2030);">🤖</div>
+                <div class="news-card-body">
+                    <div class="news-tag">產品更新</div>
+                    <h4>翔逸 CRM 新版發布，內建 AI 智慧跟單提醒與商機評分功能</h4>
+                    <p>透過大語言模型分析客戶互動紀錄，自動標記高潛力商機，助業務團隊精準出擊。</p>
+                    <div class="news-date">2026 — 02 — 25</div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+

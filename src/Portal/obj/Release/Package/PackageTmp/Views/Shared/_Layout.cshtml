@@ -1,0 +1,291 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>翔逸資訊 MyFlySoft — 企業資訊系統整合解決方案</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Noto+Serif+TC:wght@700;900&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/index.css">
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <nav>
+        <a class="nav-logo" href="#">
+            <div class="nav-logo-wordmark">
+                <span class="nav-logo-en">my<span class="fly">fly</span>soft</span>
+                <span class="nav-logo-zh">翔逸</span>
+            </div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#" data-zh="首頁" data-en="Home">首頁</a></li>
+            <li><a href="#" data-zh="產品服務" data-en="Products">產品服務</a></li>
+            <li><a href="#" data-zh="解決方案" data-en="Solutions">解決方案</a></li>
+            <li><a href="#" data-zh="雲端主機服務" data-en="Cloud Hosting">雲端主機服務</a></li>
+            <li><a href="#" data-zh="最新消息" data-en="News">最新消息</a></li>
+            <li><a href="#" data-zh="故障報修" data-en="Support">故障報修</a></li>
+            <li><a href="#inquiry" data-zh="聯絡我們" data-en="Contact">聯絡我們</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#" class="btn-ghost" data-zh="客戶登入" data-en="Login">客戶登入</a>
+            <a href="#inquiry" class="btn-teal nav-cta-desktop" data-zh="免費諮詢" data-en="Free Consult">免費諮詢</a>
+            <div class="nav-flags">
+                <button class="flag-btn active" id="flagTW" onclick="switchLang('zh')" title="繁體中文">
+                    <img src="https://flagcdn.com/w40/tw.png" alt="TW">
+                    <span class="flag-tooltip">繁體中文</span>
+                </button>
+                <button class="flag-btn" id="flagUS" onclick="switchLang('en')" title="English">
+                    <img src="https://flagcdn.com/w40/us.png" alt="US">
+                    <span class="flag-tooltip">English</span>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 移动菜单 -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#" data-zh="首頁" data-en="Home">首頁</a></li>
+            <li><a href="#" data-zh="產品服務" data-en="Products">產品服務</a></li>
+            <li><a href="#" data-zh="解決方案" data-en="Solutions">解決方案</a></li>
+            <li><a href="#" data-zh="雲端主機服務" data-en="Cloud Hosting">雲端主機服務</a></li>
+            <li><a href="#" data-zh="最新消息" data-en="News">最新消息</a></li>
+            <li><a href="#" data-zh="故障報修" data-en="Support">故障報修</a></li>
+            <li><a href="#inquiry" data-zh="聯絡我們" data-en="Contact Us">聯絡我們</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <a href="#inquiry" class="btn-teal" data-zh="免費諮詢" data-en="Free Consult">免費諮詢</a>
+        </div>
+    </div>
+
+    <!-- 主体内容 -->
+    <main>
+        @RenderBody()
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" style="display:flex;align-items:center;gap:0;text-decoration:none;margin-bottom:12px;line-height:1;">
+                        <span style="font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:900;color:#fff;letter-spacing:-0.5px;font-style:italic;">my<span style="color:var(--teal);">fly</span>soft</span>
+                        <span style="font-family:'Noto Serif TC','Playfair Display',serif;font-size:20px;font-weight:900;color:rgba(255,255,255,0.88);margin-left:10px;letter-spacing:2px;">翔逸</span>
+                    </a>
+                    <p>深耕台灣 20 年以上的軟體開發公司，專注企業資訊化與數位轉型，提供 ERP、POS、WMS 等全方位解決方案。</p>
+                    <div style="display:flex;gap:10px;">
+                        <a href="#" style="width:36px;height:36px;background:rgba(255,255,255,0.07);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;text-decoration:none;" title="官網">🌐</a>
+                        <a href="#" style="width:36px;height:36px;background:rgba(255,255,255,0.07);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;text-decoration:none;" title="Line 官方帳號">💬</a>
+                        <a href="#" style="width:36px;height:36px;background:rgba(255,255,255,0.07);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;text-decoration:none;" title="聯絡信箱">📧</a>
+                        <a href="#" style="width:36px;height:36px;background:rgba(255,255,255,0.07);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;text-decoration:none;" title="Facebook">📘</a>
+                    </div>
+                    <div style="margin-top:20px;display:flex;flex-direction:column;gap:8px;">
+                        <div style="display:flex;align-items:flex-start;gap:9px;font-size:13px;color:var(--gray-500);">
+                            <span style="color:var(--teal);font-size:14px;flex-shrink:0;margin-top:1px;">🏢</span>
+                            <span>統一編號：<span style="color:var(--gray-300);">28905837</span></span>
+                        </div>
+                        <div style="display:flex;align-items:flex-start;gap:9px;font-size:13px;color:var(--gray-500);">
+                            <span style="color:var(--teal);font-size:14px;flex-shrink:0;margin-top:1px;">📞</span>
+                            <a href="tel:+886226811255" style="color:var(--gray-300);text-decoration:none;transition:color .2s;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--gray-300)'">02-2681-1255 #15</a>
+                        </div>
+                        <div style="display:flex;align-items:flex-start;gap:9px;font-size:13px;color:var(--gray-500);">
+                            <span style="color:var(--teal);font-size:14px;flex-shrink:0;margin-top:2px;">📍</span>
+                            <a href="https://maps.google.com/?q=新北市板橋區金門街111號1樓" target="_blank" style="color:var(--gray-300);text-decoration:none;transition:color .2s;line-height:1.5;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--gray-300)'">220 新北市板橋區金門街 111 號 1 樓</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>產品</h5>
+                    <ul>
+                        <li><a href="#">ERP 企業資源規劃</a></li>
+                        <li><a href="#">POS 銷售管理</a></li>
+                        <li><a href="#">WMS 倉儲管理</a></li>
+                        <li><a href="#">人事薪資系統</a></li>
+                        <li><a href="#">電商整合平台</a></li>
+                        <li><a href="#">行動 App 開發</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>解決方案</h5>
+                    <ul>
+                        <li><a href="#">零售連鎖</a></li>
+                        <li><a href="#">製造業</a></li>
+                        <li><a href="#">餐飲業</a></li>
+                        <li><a href="#">物流配送</a></li>
+                        <li><a href="#">電商 OMO</a></li>
+                        <li><a href="#">醫療診所</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>公司資訊</h5>
+                    <ul>
+                        <li><a href="#">關於翔逸</a></li>
+                        <li><a href="#">最新消息</a></li>
+                        <li><a href="#">客戶案例</a></li>
+                        <li><a href="#">聯絡我們</a></li>
+                        <li><a href="#">隱私政策</a></li>
+                        <li><a href="#">服務條款</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 翔逸資訊企業有限公司 MyFlySoft Technology Co., Ltd. — All Rights Reserved</span>
+                <span>📍 台灣 · <a href="https://myflysoft.com.tw" style="color:var(--teal);text-decoration:none;">myflysoft.com.tw</a></span>
+            </div>
+        </div>
+    </footer>
+    <!-- BACK TO TOP -->
+    <button class="back-to-top visible" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回頂部">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </button>
+
+    <!-- TESTIMONIAL WINDOW -->
+    <div class="testi-window" id="testiWindow">
+        <div class="testi-win-header">
+            <div class="testi-win-title">我們的客戶說</div>
+            <button class="testi-win-close" onclick="toggleTesti()">✕</button>
+        </div>
+        <div class="testi-slides" id="testiSlides">
+
+            <div class="testi-slide active">
+                <div class="testi-quote">公司態度積極、專業、有完整的規劃能力，價格和開發排程都很合理，尤其是訪談和規格書非常完善，甚至我沒想到的他們都幫我設想到了。絕對是一家有經驗、專業、熱忱的公司，值得我信賴。</div>
+                <div class="testi-avatar-wrap">
+                    <div class="testi-stars">★★★★★</div>
+                    <div class="testi-avatar">👟</div>
+                    <div class="testi-name">彭琥鞋業</div>
+                    <div class="testi-role">Manager</div>
+                </div>
+            </div>
+
+            <div class="testi-slide">
+                <div class="testi-quote">導入 ERP 系統後，我們的進銷存作業效率大幅提升，報表產出時間從半天縮短到幾分鐘。翔逸的團隊服務親切，上線後的支援也非常即時。</div>
+                <div class="testi-avatar-wrap">
+                    <div class="testi-stars">★★★★★</div>
+                    <div class="testi-avatar">🏭</div>
+                    <div class="testi-name">台灣製造業客戶</div>
+                    <div class="testi-role">IT Manager</div>
+                </div>
+            </div>
+
+            <div class="testi-slide">
+                <div class="testi-quote">POS 系統穩定又好用，全台 30 家分店統一管理，總部可以即時看到每間門市的銷售狀況。客製化的需求翔逸都能幫我們實現，非常滿意！</div>
+                <div class="testi-avatar-wrap">
+                    <div class="testi-stars">★★★★★</div>
+                    <div class="testi-avatar">🏪</div>
+                    <div class="testi-name">連鎖零售業者</div>
+                    <div class="testi-role">Operations Director</div>
+                </div>
+            </div>
+
+            <div class="testi-slide">
+                <div class="testi-quote">翔逸幫我們開發了整套餐飲管理系統，從點餐到廚房顯示、外送整合，一氣呵成。開發過程中溝通順暢，時程如期完成，真的很專業。</div>
+                <div class="testi-avatar-wrap">
+                    <div class="testi-stars">★★★★★</div>
+                    <div class="testi-avatar">🍽️</div>
+                    <div class="testi-name">餐飲連鎖品牌</div>
+                    <div class="testi-role">CEO</div>
+                </div>
+            </div>
+
+            <div class="testi-slide">
+                <div class="testi-quote">我們的倉儲作業以前完全靠 Excel，導入 WMS 之後，揀貨錯誤率下降超過 80%，庫存準確度大幅提升。這套系統物超所值！</div>
+                <div class="testi-avatar-wrap">
+                    <div class="testi-stars">★★★★★</div>
+                    <div class="testi-avatar">📦</div>
+                    <div class="testi-name">電商物流業者</div>
+                    <div class="testi-role">Warehouse Manager</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="testi-dots" id="testiDots"></div>
+    </div>
+
+    <!-- LANG TOAST -->
+    <div class="lang-toast" id="langToast">
+        <span class="lang-toast-icon" id="langToastIcon">🌐</span>
+        <div class="lang-toast-title" id="langToastTitle">切換語言中</div>
+        <div class="lang-toast-msg" id="langToastMsg">正在載入介面…</div>
+        <div class="lang-toast-bar"><div class="lang-toast-fill" id="langToastFill"></div></div>
+    </div>
+
+    <!-- AI CHAT WINDOW -->
+    <div class="ai-window" id="aiWindow">
+        <div class="ai-win-header">
+            <div class="ai-win-avatar">🤖</div>
+            <div class="ai-win-info">
+                <div class="ai-win-name" id="aiWinName">翔逸 AI 助手</div>
+                <div class="ai-win-status" id="aiWinStatus">線上服務中</div>
+            </div>
+            <button class="ai-win-close" onclick="toggleAI()">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages"></div>
+        <div class="ai-input-area">
+            <input type="text" class="ai-input" id="aiInput" placeholder="請輸入您的問題…">
+            <button class="ai-send" onclick="aiSend()">➤</button>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE FAB COLUMN -->
+    <div class="fab-group">
+        <!-- AI Assistant -->
+        <button class="ai-fab-btn" onclick="toggleAI()" title="AI 助手">
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Robot head -->
+                <rect x="5" y="8" width="18" height="13" rx="3" fill="rgba(255,255,255,0.95)" />
+                <!-- Antenna -->
+                <line x1="14" y1="8" x2="14" y2="4" stroke="rgba(255,255,255,0.9)" stroke-width="2" stroke-linecap="round" />
+                <circle cx="14" cy="3.5" r="1.8" fill="#00e8b8" />
+                <!-- Eyes -->
+                <circle cx="10" cy="14" r="2.2" fill="#007ab8" />
+                <circle cx="10.8" cy="13.2" r="0.7" fill="white" />
+                <circle cx="18" cy="14" r="2.2" fill="#007ab8" />
+                <circle cx="18.8" cy="13.2" r="0.7" fill="white" />
+                <!-- Mouth -->
+                <path d="M10 18.5 Q14 21 18 18.5" stroke="#0f1f38" stroke-width="1.5" stroke-linecap="round" fill="none" />
+                <!-- Ears -->
+                <rect x="2.5" y="11" width="2.5" height="5" rx="1.2" fill="rgba(255,255,255,0.8)" />
+                <rect x="23" y="11" width="2.5" height="5" rx="1.2" fill="rgba(255,255,255,0.8)" />
+            </svg>
+            <span class="ai-fab-badge"></span>
+        </button>
+
+        <!-- Testimonials -->
+        <button class="testi-fab-btn" onclick="toggleTesti()" title="客戶好評">
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Speech bubble -->
+                <path d="M4 6C4 4.9 4.9 4 6 4H22C23.1 4 24 4.9 24 6V17C24 18.1 23.1 19 22 19H16L12 24L8 19H6C4.9 19 4 18.1 4 17V6Z" fill="rgba(255,255,255,0.95)" />
+                <!-- Star rating dots -->
+                <circle cx="9" cy="11" r="1.5" fill="#ff6b35" />
+                <circle cx="14" cy="11" r="1.5" fill="#ff6b35" />
+                <circle cx="19" cy="11" r="1.5" fill="#ff6b35" />
+                <!-- Quote lines -->
+                <line x1="8" y1="15" x2="14" y2="15" stroke="#e8430a" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+        </button>
+
+        <!-- Phone -->
+        <a href="tel:+886212345678" class="fab-btn fab-secondary" title="電話洽詢">
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
+                <path d="M6.6 10.8C7.8 13.2 9.8 15.2 12.2 16.4L14.2 14.4C14.46 14.14 14.84 14.06 15.18 14.18C16.28 14.54 17.48 14.74 18.7 14.74C19.42 14.74 20 15.32 20 16.04V19.26C20 19.98 19.42 20.56 18.7 20.56C10.34 20.56 3.56 13.78 3.56 5.42C3.56 4.7 4.14 4.12 4.86 4.12H8.1C8.82 4.12 9.4 4.7 9.4 5.42C9.4 6.64 9.6 7.82 9.96 8.94C10.06 9.28 9.98 9.66 9.72 9.92L7.7 11.94L6.6 10.8Z" fill="white" stroke="none" />
+            </svg>
+        </a>
+
+        <!-- Free Consult -->
+        <a href="#inquiry" class="fab-btn fab-primary" title="免費諮詢">
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
+                <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" fill="#0f1f38" />
+                <circle cx="8.5" cy="10" r="1.3" fill="white" />
+                <circle cx="12" cy="10" r="1.3" fill="white" />
+                <circle cx="15.5" cy="10" r="1.3" fill="white" />
+            </svg>
+        </a>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    @RenderSection("scripts", required: false)
+</body>
+</html>sss
